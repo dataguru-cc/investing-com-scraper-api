@@ -69,19 +69,39 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "total_results": 0,
-  "returned_results": 0,
+  "query": "apple",
+  "total_results": 93,
+  "returned_results": 20,
   "results": [
     {
-      "id": "1234567890",
-      "name": "string",
-      "symbol": "string",
-      "asset_type": "string",
-      "type_label": "string",
-      "exchange": "string",
-      "country": "string",
-      "url": "https://example.com/..."
+      "id": "6408",
+      "name": "Apple Inc",
+      "symbol": "AAPL",
+      "asset_type": "equities",
+      "type_label": "Stock - NASDAQ",
+      "exchange": "NASDAQ",
+      "country": "USA",
+      "url": "https://www.investing.com/equities/apple-computer-inc"
+    },
+    {
+      "id": "959642",
+      "name": "Apple Hospitality REIT Inc",
+      "symbol": "APLE",
+      "asset_type": "equities",
+      "type_label": "Stock - NYSE",
+      "exchange": "NYSE",
+      "country": "USA",
+      "url": "https://www.investing.com/equities/apple-hospitality-reit-inc"
+    },
+    {
+      "id": "1210734",
+      "name": "T-Rex 2X Long Apple Daily Target ETF",
+      "symbol": "AAPX",
+      "asset_type": "etf",
+      "type_label": "ETF - NYSE",
+      "exchange": "NYSE",
+      "country": "USA",
+      "url": "https://www.investing.com/etfs/aapx"
     }
   ],
   "_metadata": {
@@ -126,119 +146,191 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "url": "https://example.com/...",
-  "id": "1234567890",
-  "name": "string",
-  "short_name": "string",
-  "symbol": "string",
-  "isin": "string",
-  "exchange": "string",
-  "exchange_full_name": "string",
-  "country": "string",
+  "url": "https://www.investing.com/equities/apple-computer-inc",
+  "id": "6408",
+  "name": "Apple Inc",
+  "short_name": "Apple",
+  "symbol": "AAPL",
+  "isin": null,
+  "exchange": "NASDAQ",
+  "exchange_full_name": "Nasdaq Stock Exchange",
+  "country": "United States",
   "currency": "USD",
-  "is_market_open": false,
+  "is_market_open": true,
   "is_delayed": false,
   "price": {
-    "last": 0.0,
-    "change": 0.0,
-    "change_percent": 0.0,
-    "previous_close": 0.0,
-    "open": 0.0,
-    "day_high": 0.0,
-    "day_low": 0.0,
-    "fifty_two_week_high": 0.0,
-    "fifty_two_week_low": 0.0,
-    "bid": 0.0,
-    "ask": 0.0,
-    "volume": 0,
-    "average_volume": 0,
-    "last_update": "2026-01-01T12:00:00Z",
-    "extended_hours": {
-      "session": "pre-market",
-      "price": 0.0,
-      "change": 0.0,
-      "change_percent": 0.0
-    }
+    "last": 332.18,
+    "change": -0.49,
+    "change_percent": -0.15,
+    "previous_close": 332.67,
+    "open": 332.42,
+    "day_high": 332.92,
+    "day_low": 330.38,
+    "fifty_two_week_high": 360.83,
+    "fifty_two_week_low": 243.42,
+    "bid": null,
+    "ask": null,
+    "volume": 1927737,
+    "average_volume": 42513918,
+    "last_update": "2026-12-15T14:35:39Z",
+    "extended_hours": null
   },
-  "market_cap": 0.0,
-  "price_change_percent": {},
-  "key_stats": {},
+  "market_cap": 4817273011180.0,
+  "price_change_percent": {
+    "1d": -0.15,
+    "1w": -6.2957,
+    "1m": -6.8796,
+    "3m": 0.1268,
+    "6m": 11.9223,
+    "ytd": 22.0334,
+    "1y": 21.0317,
+    "3y": 67.9202,
+    "5y": 85.0307
+  },
+  "key_stats": {
+    "Prev. Close": "332.67",
+    "Open": "332.42",
+    "Day's Range": "330.38 - 332.92",
+    "52 wk Range": "243.42 - 360.83",
+    "Volume": "1.81M",
+    "Average Vol. (3m)": "42.72M",
+    "1-Year Change": "21.8%",
+    "Book Value / Share": "7.68",
+    "Market Cap": "4.82T",
+    "Shares Outstanding": "14.53B",
+    "Revenue": "478.83B",
+    "Net Income": "132.18B",
+    "EPS": "9.01",
+    "Next Earnings Date": "Feb 04, 2027",
+    "Dividend (Yield)": "1.08 (0.3%)",
+    "Relative Strength Index (14d)": "37.54",
+    "P/E Ratio": "36.9x",
+    "Return on Assets": "34.6%",
+    "Return on Equity": "142.3%",
+    "Gross Profit Margin": "48.8%",
+    "Price/Book": "43.1x",
+    "EBITDA": "171.49B",
+    "EV/EBITDA": "27.9x",
+    "Beta": "1.07"
+  },
   "profile": {
-    "sector": "string",
-    "industry": "string",
-    "employees": 0,
-    "equity_type": "string",
-    "description": "string",
-    "address": "string",
-    "phone": "string",
-    "website": "string",
+    "sector": "Technology",
+    "industry": "Computers, Phones & Household Electronics",
+    "employees": 167000,
+    "equity_type": "ORD",
+    "description": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories, including Apple Watch, AirPods, Beats products, Apple Vision Pro, Apple TV 4K, HomePod, and Apple HomeView, as well as…",
+    "address": "One Apple Park Way MS 927-4GC, Cupertino, 95014, United States",
+    "phone": "+1 555-0100",
+    "website": "https://www.apple.com",
     "executives": [
       {
-        "name": "string",
-        "title": "string",
-        "age": 0,
-        "since": 0
+        "name": "Timothy Donald Cook",
+        "title": "Executive Chairman of the Board",
+        "age": 66,
+        "since": 2026
+      },
+      {
+        "name": "John Ternus",
+        "title": "CEO & Director",
+        "age": 50,
+        "since": 2026
       }
     ]
   },
   "earnings": {
     "latest_release": {
-      "date": "2026-01-01T12:00:00Z",
-      "date_type": "string",
-      "fiscal_year": 0,
-      "fiscal_quarter": 0,
-      "eps_actual": 0.0,
-      "eps_forecast": 0.0,
-      "eps_surprise_percent": 0.0,
-      "revenue_actual": 0.0,
-      "revenue_forecast": 0.0,
-      "revenue_surprise_percent": 0.0
+      "date": "2026-11-02",
+      "date_type": "official",
+      "fiscal_year": 2026,
+      "fiscal_quarter": 4,
+      "eps_actual": 2.1,
+      "eps_forecast": 1.99,
+      "eps_surprise_percent": 5.53,
+      "revenue_actual": 114480000000.0,
+      "revenue_forecast": 113380000000.0,
+      "revenue_surprise_percent": 0.97
     },
     "next_release": {
-      "date": "2026-01-01T12:00:00Z",
-      "date_type": "string",
-      "fiscal_year": 0,
-      "fiscal_quarter": 0,
-      "eps_actual": 0.0,
-      "eps_forecast": 0.0,
-      "eps_surprise_percent": 0.0,
-      "revenue_actual": 0.0,
-      "revenue_forecast": 0.0,
-      "revenue_surprise_percent": 0.0
+      "date": "2027-02-04",
+      "date_type": "tentative",
+      "fiscal_year": 2026,
+      "fiscal_quarter": null,
+      "eps_actual": null,
+      "eps_forecast": 2.9,
+      "eps_surprise_percent": null,
+      "revenue_actual": null,
+      "revenue_forecast": 156170000000.0,
+      "revenue_surprise_percent": null
     }
   },
   "analyst_consensus": {
-    "recommendation": "string",
-    "target_price_mean": 0.0,
-    "target_price_high": 0.0,
-    "target_price_low": 0.0,
-    "upside_percent": 0.0,
-    "analysts": 0,
-    "buy": 0,
-    "hold": 0,
-    "sell": 0,
-    "last_rating_date": "2026-01-01T12:00:00Z"
+    "recommendation": "buy",
+    "target_price_mean": 350.33,
+    "target_price_high": 425.0,
+    "target_price_low": 250.0,
+    "upside_percent": 5.31,
+    "analysts": 44,
+    "buy": 26,
+    "hold": 12,
+    "sell": 6,
+    "last_rating_date": "2026-12-14"
   },
   "technical_summary": [
     {
-      "interval": "string",
-      "summary": "string",
-      "moving_averages": "string",
+      "interval": "30 Minutes",
+      "summary": "Strong Sell",
+      "moving_averages": "Strong Sell",
       "moving_averages_buy": 0,
-      "moving_averages_sell": 0,
-      "indicators": "string",
+      "moving_averages_sell": 12,
+      "indicators": "Strong Sell",
       "indicators_buy": 0,
-      "indicators_sell": 0,
-      "as_of": "string"
+      "indicators_sell": 9,
+      "as_of": "2026-12-15T14:34:47.697Z"
+    },
+    {
+      "interval": "Hourly",
+      "summary": "Strong Sell",
+      "moving_averages": "Strong Sell",
+      "moving_averages_buy": 0,
+      "moving_averages_sell": 12,
+      "indicators": "Strong Sell",
+      "indicators_buy": 0,
+      "indicators_sell": 8,
+      "as_of": "2026-12-15T14:34:47.697Z"
+    },
+    {
+      "interval": "5 Hours",
+      "summary": "Strong Sell",
+      "moving_averages": "Strong Sell",
+      "moving_averages_buy": 0,
+      "moving_averages_sell": 12,
+      "indicators": "Strong Sell",
+      "indicators_buy": 0,
+      "indicators_sell": 7,
+      "as_of": "2026-12-15T14:34:47.697Z"
     }
   ],
   "dividends": [
     {
-      "ex_date": "2026-01-01T12:00:00Z",
-      "amount": 0.0,
-      "type": "string",
-      "payment_date": "2026-01-01T12:00:00Z",
-      "yield_percent": 0.0
+      "ex_date": "2026-11-12",
+      "amount": 0.27,
+      "type": "Quarterly",
+      "payment_date": "2026-11-16",
+      "yield_percent": 0.3037
+    },
+    {
+      "ex_date": "2026-08-10",
+      "amount": 0.27,
+      "type": "Quarterly",
+      "payment_date": "2026-08-13",
+      "yield_percent": 0.3447
+    },
+    {
+      "ex_date": "2026-05-11",
+      "amount": 0.27,
+      "type": "Quarterly",
+      "payment_date": "2026-05-14",
+      "yield_percent": 0.3682
     }
   ],
   "_metadata": {
