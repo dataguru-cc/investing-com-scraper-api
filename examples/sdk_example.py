@@ -1,8 +1,8 @@
 """Investing.com scraper API: DataGuru Python SDK example.
 
 Runs DataGuru's Investing.com APIs and prints the JSON they return:
-  - Investing.com Market Search: $0.0012 per successful request ($1.20 per 1,000)
-  - Investing.com Stock Details: $0.0022 per successful request ($2.20 per 1,000)
+  - Investing.com Market Search: $0.0018 per request ($1.80 per 1,000)
+  - Investing.com Stock Details: $0.0029 per successful request ($2.90 per 1,000)
 
 Setup:
     pip install -r requirements.txt

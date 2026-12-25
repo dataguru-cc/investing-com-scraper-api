@@ -2,14 +2,14 @@
 
 Scrape Investing.com with a JSON API. This repo has working Python examples for DataGuru's Investing.com scraper APIs: Investing.com Market Search and Investing.com Stock Details.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0018 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Investing.com APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Investing.com Market Search](#investing-com-market-search) | Search Investing.com by company name or ticker and get matching stocks, ETFs, indices, funds, bonds, currencies, commodities and crypto with their symbol, exchange, country and page URL. | $0.0012 | [https://dataguru.cc/apis/investing-market-search/](https://dataguru.cc/apis/investing-market-search/) |
-| [Investing.com Stock Details](#investing-com-stock-details) | Get a stock's quote from its Investing.com page, including price, change, volume, market cap, key ratios, company profile, earnings, analyst consensus, technical summary and dividends. | $0.0022 | [https://dataguru.cc/apis/investing-stock-details/](https://dataguru.cc/apis/investing-stock-details/) |
+| [Investing.com Market Search](#investing-com-market-search) | Search Investing.com by company name or ticker and get matching stocks, ETFs, indices, funds, bonds, currencies, commodities and crypto with their symbol, exchange, country and page URL. | $0.0018 | [https://dataguru.cc/apis/investing-market-search/](https://dataguru.cc/apis/investing-market-search/) |
+| [Investing.com Stock Details](#investing-com-stock-details) | Get a stock's quote from its Investing.com page, including price, change, volume, market cap, key ratios, company profile, earnings, analyst consensus, technical summary and dividends. | $0.0029 | [https://dataguru.cc/apis/investing-stock-details/](https://dataguru.cc/apis/investing-stock-details/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Search Investing.com by company name or ticker and get matching stocks, ETFs, indices, funds, bonds, currencies, commodities and crypto with their symbol, exchange, country and page URL.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/investing/markets/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0018 per request ($1.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/investing-market-search/
 - Documentation: https://dataguru.cc/documentation/investing-market-search/
@@ -122,7 +122,7 @@ Values are type placeholders from the API's published schema, not real data.
 Get a stock's quote from its Investing.com page, including price, change, volume, market cap, key ratios, company profile, earnings, analyst consensus, technical summary and dividends.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/investing/stocks/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0029 per successful request ($2.90 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/investing-stock-details/
 - Documentation: https://dataguru.cc/documentation/investing-stock-details/
