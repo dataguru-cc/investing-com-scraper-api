@@ -45,7 +45,7 @@ Search Investing.com by company name or ticker and get matching stocks, ETFs, in
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/investing/markets/search`
 - Price: $0.0018 per request ($1.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/investing-market-search/
 - Documentation: https://dataguru.cc/documentation/investing-market-search/
 
@@ -123,7 +123,7 @@ Get a stock's quote from its Investing.com page, including price, change, volume
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/investing/stocks/details`
 - Price: $0.0029 per successful request ($2.90 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/investing-stock-details/
 - Documentation: https://dataguru.cc/documentation/investing-stock-details/
 
